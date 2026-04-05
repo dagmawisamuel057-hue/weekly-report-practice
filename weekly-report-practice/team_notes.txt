@@ -1,0 +1,4 @@
+Team Notes
+- Review weekly updates
+- Track task progress
+- Document issues
